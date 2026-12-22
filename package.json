@@ -28,10 +28,10 @@
     "privacy:measure": "pnpm --filter @penteos/core exec vitest run privacy-measure"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "esbuild": "0.28.2",
-    "node-gyp": "^13.1.0",
-    "typescript": "^7.0.2",
+    "node-gyp": "^13.2.0",
+    "typescript": "^7.1.2",
     "vitest": "^4.1.12"
   },
   "pnpm": {
